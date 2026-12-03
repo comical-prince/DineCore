@@ -1,0 +1,31 @@
+[project]
+name = "foodorderingapi"
+version = "0.1.0"
+description = "A modular and transactional RESTful API for a food ordering platform, built with FastAPI and MySQL."
+readme = "README.md"
+authors = [
+    { name = "Prince Gupta", email = "224413212+comical-prince@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "email-validator>=2.3.0",
+    "fastapi>=0.141.1",
+    "pwdlib[argon2]>=0.3.1",
+    "pydantic>=2.13.5",
+    "pydantic-settings>=2.15.0",
+    "pyjwt>=2.14.0",
+    "pymysql>=1.2.3",
+    "sqlalchemy>=2.0.54",
+    "uvicorn>=0.53.0",
+]
+
+[project.scripts]
+foodorderingapi = "foodorderingapi:main"
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
